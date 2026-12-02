@@ -25,7 +25,15 @@ ALso: ThinkingBlock surprise. content is a list of blocks, never assume index 0
 
 \# 2026-11-16 (session 4 finished)
 
-Done: wrote and integrated a simple calculator tool into the call loop 
+Done: wrote and integrated a simple calculator tool into the call loop
 
 Confusion: tool recursion, tool thinking and selection
+
+
+
+\#2026-11-22 ( session 6, 7 finished :) ) 
+
+Done: max steps for loop; JSONL logging of statistics; and a small script that prints the logged run as transcripts. 
+
+Confusion: model directly hallucinated response of a simple mathematical problem; with two operations; without using the calculator tool I set up beforehand. 
 
