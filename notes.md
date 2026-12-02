@@ -31,9 +31,21 @@ Confusion: tool recursion, tool thinking and selection
 
 
 
-\#2026-11-22 ( session 6, 7 finished :) ) 
+\#2026-11-22 ( session 6, 7 finished :) )
 
-Done: max steps for loop; JSONL logging of statistics; and a small script that prints the logged run as transcripts. 
+Done: max steps for loop; JSONL logging of statistics; and a small script that prints the logged run as transcripts.
 
-Confusion: model directly hallucinated response of a simple mathematical problem; with two operations; without using the calculator tool I set up beforehand. 
+Confusion: model directly hallucinated response of a simple mathematical problem; with two operations; without using the calculator tool I set up beforehand.
+
+
+
+\#2026-12-2 ( session 8 finished)
+
+Done: splitting script into components: run, agent, and tools. 
+
+Confusion: Hard to use txt files as python files, would be no problem if VS code was on device though
+
+
+
+
 
