@@ -41,11 +41,14 @@ Confusion: model directly hallucinated response of a simple mathematical problem
 
 \#2026-12-2 ( session 8 finished)
 
-Done: splitting script into components: run, agent, and tools. 
+Done: splitting script into components: run, agent, and tools.
 
 Confusion: Hard to use txt files as python files, would be no problem if VS code was on device though
 
 
 
+\#2026-12-3 (session 9 finished)
+Done: Read Anthropic blog post: Writing effective tools for agents - with agents
 
+Confusion: none really, just lots of information that have to practice to ingest
 
